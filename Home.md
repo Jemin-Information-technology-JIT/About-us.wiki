@@ -19,12 +19,8 @@ JIT focused on client satisfaction by improving existing
 
 Technologies and Inventing new Technologies.
 
-Jemin Information Technology(JIT) is focused on Advanced Software Development, WebDesign, Developing utilities, WebPublishing ,Cloud computing , and Client Services. JIT provides information technology, software engineering , research , and Quality Analysis.
-
 [Why Us?](https://github.com/Jemin-Information-technology-JIT/About-us/blob/main/README.md#why-us)
-We always focused on Wilmix Research
-
-Lab (WRL) Techniques that give Best Product for our IT industry.
+We always focused on Wilmix Research Lab (WRL) Techniques that give Best Product for our IT industry.
 
 So WRL is meant for Testing
 
@@ -75,4 +71,3 @@ Operating system Development Inventing standard Technology according to market s
 [Services Categories](https://github.com/Jemin-Information-technology-JIT/About-us/blob/main/README.md#services-categories)
 Business Applications Advanced Project Management Oracle Application Management Cloud Engineering Services Testing Customer Service Human Resource Finance and Accounting
 
-Note: Due to hackers attack my mailid [wilmixjemin888@gmail.com](mailto:wilmixjemin888@gmail.com) . I can't open gmail.com. So new jemininformationtechnology organization is created.
